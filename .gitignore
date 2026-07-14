@@ -1,0 +1,47 @@
+# Binários compilados
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Binário de teste, criado por 'go test -c'
+*.test
+
+# Output de profiling do go tool cover
+*.out
+
+# Dependências (se usar vendor)
+/vendor/
+
+# Arquivo de workspace do Go (a menos que queira versionar)
+go.work
+go.work.sum
+
+# Variáveis de ambiente / segredos
+.env
+.env.local
+*.env
+
+# Build outputs comuns (ajuste conforme seu projeto)
+/bin/
+/build/
+/dist/
+
+# Arquivos de IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Arquivos específicos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Arquivos de configuração local
+config.local.yaml
+config.local.json
