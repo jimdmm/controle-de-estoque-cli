@@ -83,6 +83,13 @@ func ReadEditProductInput() (model.ProductID, string) {
 
 	return model.ProductID(productIDInt), field
 }
+func ReadDeleteProductInput() model.ProductID {
+	fmt.Print("Informe o Id do produto que deseja deletar: ")
+	productID, _ := reader.ReadString('\n')
+	productIDInt, _ := strconv.Atoi(strings.TrimSpace(productID))
+
+	return model.ProductID(productIDInt)
+}
 
 func ReadNewValueInput(field string) string {
 	fmt.Printf("Informe o novo valor para %s: ", field)
