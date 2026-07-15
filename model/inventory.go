@@ -24,7 +24,7 @@ func NewInventory() *Inventory {
 	return &Inventory{}
 }
 
-func (e *Inventory) AdicionarProduto(i *ProductInput) Product {
+func (e *Inventory) AdicionarProduto(i *ProductInput) *Product {
 	e.nextID += 1
 
 	product := Product{
@@ -37,7 +37,7 @@ func (e *Inventory) AdicionarProduto(i *ProductInput) Product {
 
 	e.products = append(e.products, product)
 
-	return product
+	return &product
 }
 
 func (e *Inventory) ListarProduto() []Product {
