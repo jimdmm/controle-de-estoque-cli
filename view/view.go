@@ -108,11 +108,11 @@ func ShowAllProducts(products map[model.ProductID]model.Product) {
 
 		fmt.Printf(
 			"==============================================="+"\n"+
-				"PRODUCT ID: %d"+"\n"+
-				"NAME: %s"+"\n"+
-				"CATEGORY: %s"+"\n"+
+				"ID PRODUTO: %d"+"\n"+
+				"NOME: %s"+"\n"+
+				"CATEGORIA: %s"+"\n"+
 				"PRICE: %.2f"+"\n"+
-				"QUANTITY: %d"+"\n"+
+				"QUANTIDADE: %d"+"\n"+
 				"==============================================="+"\n",
 			id, name, category, price, quantity)
 	}
