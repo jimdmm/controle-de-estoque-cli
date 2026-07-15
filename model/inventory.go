@@ -40,7 +40,7 @@ func (e *Inventory) AdicionarProduto(i *ProductInput) *Product {
 	return &product
 }
 
-func (e *Inventory) ListarProduto() []Product {
+func (e *Inventory) ListarProdutos() []Product {
 	return e.products
 }
 

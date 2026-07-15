@@ -28,6 +28,12 @@ func (c *Controller) Execute() {
 			productInput := view.ReadProdutoInput()
 			p := c.inventory.AdicionarProduto(productInput)
 			view.ShowMessage("Produto criado com ID %d: %s\n", []any{p.ID, p.Name})
+		case "2", "listar":
+			products := c.inventory.ListarProdutos()
+			view.ShowAllProducts(products)
+		default:
+			view.ShowMessage("Obrigado por utilizar o programa!", nil)
+			return
 		}
 	}
 }
